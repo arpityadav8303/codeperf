@@ -1,5 +1,4 @@
-import { MigrationInterface, QueryRunner } from "typeorm";
-
+import type { MigrationInterface, QueryRunner } from "typeorm";
 export class InitialPostgresSchema1793029896816 implements MigrationInterface {
     name = 'InitialPostgresSchema1793029896816'
 
