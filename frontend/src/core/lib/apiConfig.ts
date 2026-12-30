@@ -15,7 +15,7 @@ export const getApiBaseUrl = () => {
         return `${rawUrl}/v1`;
     }
 
-    return rawUrl;
+    return `${rawUrl}/api/v1`;
 };
 
 export const API_BASE_URL = getApiBaseUrl();
